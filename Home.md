@@ -2,11 +2,11 @@ Welcome to the Using-Blockchain-to-Track-fitness-Rewards wiki!
 
 # Short Name
 
-Securing Art using Blockchain Digital Certificates
+Using Blockchain to Track Fitness Rewards
 
 # Short Description
 
-This demonstrates a sample auction Node.js based application that stores base64 encoded and encrypted images on a Blockchain ledger and enables retrieving the same. This application launches Hyperledger Fabric network and then starts the application as a REST API server built on top of NodeSDK APIs.
+This pattern uses a Hyperledger Fabric blockchain to track and trace fitness rewards.
 
 # Offering Type
 
@@ -18,13 +18,11 @@ xxxxxx
 
 # Author
 
-* Mohan Venkataraman
-* Sandeep Pulluru 
-* Ratnakar Asara
+* Chris Tyler
 
 # Code
 
-xxxxx
+https://github.com/IBM/Using-Blockchain-to-Track-fitness-Rewards
 
 # Video
 
