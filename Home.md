@@ -42,7 +42,7 @@ With the Fitcoin app, a Fitness Club can add new members. For active members, yo
 
 # Flow
 
-[architecture diagram](./static/images/Fitcoin-architecture.png)
+[architecture diagram](https://github.com/IBM/Using-Blockchain-to-Track-fitness-Rewards/blob/master/static/images/Fitcoin-architecture.png)
 
 1. Install Hyperledger Fabric and Composer
 2. Build and Deploy the Fitcoin Blockchain Network
