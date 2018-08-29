@@ -38,7 +38,7 @@ Rewards for working out incentivizes members to use the facilities
 Ability to use their rewards more frequently and for more valuable purchases
 Visibility into their rewards lends trust to the program
 
-With the Fitcoin app, a Fitness Club can add new members. For active members, you can simulate those members receiving rewards points, redeeming rewards points, and viewing their rewards points history. Clubs can also inactivate members to simulate members cancelling their memberships, something we hope never happens.  This creates a whole ecosystem around the club and a sense of community.
+With Fitcoins, we even add a new feature to loyalty programs, community building. Furthermore, a Fitness Club can add new members. For active members, you can simulate those members receiving rewards points, redeeming rewards points, and viewing their rewards points history. Clubs can also inactivate members to simulate members cancelling their memberships, something we hope never happens.  This creates a whole ecosystem around the club and a sense of community.
 
 # Flow
 
