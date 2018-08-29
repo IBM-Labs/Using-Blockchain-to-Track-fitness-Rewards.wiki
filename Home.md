@@ -26,11 +26,19 @@ https://github.com/IBM/Using-Blockchain-to-Track-fitness-Rewards
 
 # Video
 
-https://goo.gl/jH1uCQ
+https://youtu.be/zCoEQiuNONA
 
 # Overview
 
-xxxxxxx
+One of the biggest challenges Fitness Clubs face is maintaining members. It is always cheaper to keep a member than attract new members. To retain members, some clubs will offer loyalty programs, but oftentimes, those are ineffective because they may provide future free months or potentially offer a discount to friends and family. Sometimes, the program only rewards members when they refer friends to the club.
+
+In order to make loyalty more effective, there are a few things that will improve the programs:
+
+Rewards for working out incentivizes members to use the facilities
+Ability to use their rewards more frequently and for more valuable purchases
+Visibility into their rewards lends trust to the program
+
+With the Fitcoin app, a Fitness Club can add new members. For active members, you can simulate those members receiving rewards points, redeeming rewards points, and viewing their rewards points history. Clubs can also inactivate members to simulate members cancelling their memberships, something we hope never happens.  This creates a whole ecosystem around the club and a sense of community.
 
 # Flow
 
