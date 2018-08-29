@@ -42,16 +42,11 @@ With the Fitcoin app, a Fitness Club can add new members. For active members, yo
 
 # Flow
 
-[architecture diagram](https://github.com/IBM/SecuringArt-using-Blockchain-DigitalCertificates/tree/master/readme-images/auction-diagram.png)
+[architecture diagram](./static/images/Fitcoin-architecture.png)
 
-1. Teardown any existing networks, remove any existing containers or images lying around
-2. Launch the Hyperledger Fabric network
-3. Launch the Node.js application (Rest Server wrapper of top of the NodeSDK API)
-4. Create the channel myChannel
-5. Install and instantiate the auction chaincode
-6. Invoke a transaction where the Node.js app transforms a base 64 encrypted image into a string format
-7. Store the encrypted image image on the Blockchain ledger
-8. Query ledger to get the image data by its imageID and save the image as a Thumbnail in a public folder
+1. Install Hyperledger Fabric and Composer
+2. Build and Deploy the Fitcoin Blockchain Network
+3. Build and run the Fitcoin Angular Web App
 
 # Included components
 * [Hyperledger Composer v0.19.4](https://hyperledger.github.io/composer/latest/) Hyperledger Composer is an extensive, open development toolset and framework to make developing blockchain applications easier
@@ -72,7 +67,7 @@ XXXXX
 xxxxxx
 
 ## Blog Author
-Laura Bennett
+xxxxxx
 
 ## Blog Content
 
