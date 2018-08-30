@@ -61,13 +61,12 @@ With Fitcoins, we even add a new feature to loyalty programs, community building
 * [Node.js](https://docs.docker.com/compose/): v8.9.0 or higher
 
 # Blog
-XXXXX
 
 ## Blog Title
 xxxxxx
 
 ## Blog Author
-xxxxxx
+Chris Tyler
 
 ## Blog Content
 
