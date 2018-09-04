@@ -63,14 +63,14 @@ With Fitcoins, we even add a new feature to loyalty programs, community building
 # Blog
 
 ## Blog Title
-xxxxxx
+Fitness Club Member Loyalty Rewards using Blockchain – Fitcoins
 
 ## Blog Author
 Chris Tyler
 
 ## Blog Content
 
-xxxxxx
+Link to blog: https://ibm.ent.box.com/file/316686906040
 
 # Links
 * [IBM Blockchain - Marbles demo](https://github.com/IBM-Blockchain/marbles)
